@@ -59,10 +59,12 @@
     display:flex; flex-direction:column;
   }
   .shot{
-    width:100%; aspect-ratio:390/844; overflow:hidden; border-radius:14px;
+    width:100%; aspect-ratio:390/500; overflow:hidden; border-radius:14px;
     background:#0b1226; border:1px solid rgba(255,255,255,.06);
   }
-  .shot img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center}
+  .shot img{width:100%;height:100%;display:block;object-fit:cover;object-position:center top}
+  .shot.mid img{object-position:center 25%}
+  .shot.low img{object-position:center 89%}
   .card h2{
     font-size:20px; margin:14px 0 4px; color:var(--gold-soft); font-weight:700;
   }
@@ -103,7 +105,7 @@
     </article>
 
     <article class="card">
-      <div class="shot">
+      <div class="shot mid">
         <img src="rafiqk.jpg" width="390" height="844" alt="شاشة من تطبيق رفيقك فيها أذكار المساء" loading="lazy" decoding="async">
       </div>
       <h2>رفيقك</h2>
@@ -112,7 +114,7 @@
     </article>
 
     <article class="card">
-      <div class="shot">
+      <div class="shot low">
         <img src="lugha.jpg" width="390" height="844" alt="شاشة من لغة لغتي فيها برنامج مكتوب بالعربي ونتيجته" loading="lazy" decoding="async">
       </div>
       <h2>لغتي</h2>
